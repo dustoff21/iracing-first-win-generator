@@ -1,0 +1,23 @@
+{
+  "name": "ir-first-win",
+  "version": "1.0.0",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["iracing", "social-cards", "racing"],
+  "author": "",
+  "license": "ISC",
+  "description": "iRacing First Win Social Card Generator",
+  "dependencies": {
+    "express": "4.18.2",
+    "node-fetch": "2.6.7",
+    "cors": "2.8.5",
+    "dotenv": "16.3.1",
+    "canvas": "2.11.2"
+  }
+}

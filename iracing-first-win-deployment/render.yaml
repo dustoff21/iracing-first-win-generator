@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: iracing-first-win-generator
+    env: node
+    plan: free
+    buildCommand: npm install && cd client && npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: IRACING_EMAIL
+        value: jwce21@gmail.com
+      - key: IRACING_PASSWORD
+        value: M00nSign112358
+      - key: NODE_ENV
+        value: production
